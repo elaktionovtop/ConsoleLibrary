@@ -2,6 +2,8 @@
 C# for Grandchildren: educational console application
 */
 using System;
+using System.Drawing;
+
 using static System.Console;
 
 namespace ConsoleLibrary
@@ -39,5 +41,15 @@ namespace ConsoleLibrary
             }
             return number;
         }
+
+        public static PointF ReadPointF(string prompt)
+        {
+            WriteLine(prompt);
+            PointF point = new PointF();
+            point.X = (float)ReadDouble("X: ");
+            point.Y = (float)ReadDouble("Y: ");
+            return point;
+        }
+
     }
 }
